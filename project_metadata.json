@@ -1,0 +1,21 @@
+{
+    "Project": "Neural Machine Translation using Seq2Seq Models",
+    "Dataset": "Multi30k German-English",
+    "Source Language": "German",
+    "Target Language": "English",
+    "Embedding Dimension": 128,
+    "Hidden Units": 128,
+    "Number of Layers": 2,
+    "Maximum Sequence Length": 40,
+    "Vocabulary Limit": 12000,
+    "Batch Size": 64,
+    "Training Epochs": 15,
+    "Models": [
+        "Two-Layer Baseline LSTM",
+        "Two-Layer Baseline GRU",
+        "Two-Layer Attention LSTM",
+        "Two-Layer Attention GRU"
+    ],
+    "Best BLEU Model": "Attention GRU",
+    "Best BLEU Score": 25.92
+}

@@ -1,0 +1,5 @@
+Model,BLEU Score
+Baseline LSTM,13.87
+Baseline GRU,11.96
+Attention LSTM,25.7
+Attention GRU,25.92

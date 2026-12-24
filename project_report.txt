@@ -1,0 +1,55 @@
+
+NEURAL MACHINE TRANSLATION USING SEQ2SEQ MODELS
+================================================
+
+1. PROJECT OBJECTIVE
+Build a German-to-English Neural Machine Translation system
+using Seq2Seq encoder-decoder architectures.
+
+2. DATASET
+Dataset: Multi30k
+Source Language: German
+Target Language: English
+
+3. MODEL ARCHITECTURES
+- Two-Layer Baseline LSTM
+- Two-Layer Baseline GRU
+- Two-Layer Attention LSTM
+- Two-Layer Attention GRU
+
+4. EXPERIMENTAL CONFIGURATION
+Embedding Dimension: 128
+Hidden Units: 128
+Number of Layers: 2
+Maximum Sequence Length: 40
+Vocabulary Limit: 12000
+Batch Size: 64
+Epochs: 15
+
+5. BLEU SCORE COMPARISON
+         Model  BLEU Score
+ Baseline LSTM       13.87
+  Baseline GRU       11.96
+Attention LSTM       25.70
+ Attention GRU       25.92
+
+6. KEY FINDINGS
+Attention-based models achieved higher BLEU scores
+than the baseline models in this experiment.
+
+The Attention GRU achieved the highest BLEU score
+of 25.92, closely followed by Attention LSTM at 25.70.
+
+7. LIMITATIONS
+- Rare words may not be translated accurately.
+- Long sentences can lose information due to sequence limits.
+- Greedy decoding may produce locally optimal translations.
+- Translation quality can improve with further training
+  and more advanced decoding strategies.
+
+8. CONCLUSION
+The experiment demonstrates that attention mechanisms
+improve translation performance compared with fixed-context
+baseline Seq2Seq models on the Multi30k dataset.
+
+================================================
